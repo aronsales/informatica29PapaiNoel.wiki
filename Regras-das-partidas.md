@@ -6,6 +6,6 @@ O jogo da velha é disputado entre dois adversários, com turnos alternados, em 
 
 -Será vencedor aquele que conseguir deixar três de suas marcas em sequência (na diagonal, vertical ou horizontal).
 
--Será declarado empate quando todas as 'casas' estiverem preenchidas e nenhum dos jogadores conseguir formar uma sequência que o resulte como vencedor.
+-Será declarado empate quando todas as 'casas' estiverem preenchidas e nenhum dos jogadores conseguir formar uma sequência vencedora.
 
 -Se o jogador escolher uma casa já ocupada, ele perderá a vez.
